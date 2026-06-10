@@ -1,0 +1,15 @@
+annotation-quality-assurance-checklist/
+├── README.md
+├── checklists/
+│   ├── pre_submission_qa.md
+│   ├── language_consistency_check.csv
+│   ├── object_counting_validation.md
+│   └── transcription_review_log_template.xlsx
+├── error_catalog/
+│   ├── common_annotation_errors.json
+│   ├── edge_case_library.md
+│   └── false_positive_examples.txt
+├── feedback_forms/
+│   └── reviewer_feedback_template.docx
+└── scripts/
+    └── validate_csv_labels.py
